@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "contract_version": "1.0",
-  "bank_version": "0.2.6",
-  "generated_at": "2026-11-25",
+  "bank_version": "0.2.7",
+  "generated_at": "2026-11-29",
   "questions": [
     {
       "question_id": "sec-soc-knowledge-001",
@@ -27,10 +27,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "985c34711c697a89acee1cf194f46d6ff125e5282bbe2fcd4b4883071b0715a0"
+      "content_hash": "5b9553a905ef67761b83cd3f1b71c8c29171b472cad9b2a375f4367e94577936"
     },
     {
       "question_id": "sec-soc-knowledge-002",
@@ -55,10 +55,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "ca947e5b5663ab4ecf46fce950eba1799608ea96d279af26417fef99d4c0d237"
+      "content_hash": "a1134813de33d1341d7abbb23cdbaca32ffbcc5a6fc26c86a056caf74b2863ec"
     },
     {
       "question_id": "sec-soc-knowledge-003",
@@ -83,10 +83,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "cd2de329ec53663415bf60b63ae4024c1980e18dd130ec512720f9205c94e70c"
+      "content_hash": "e86a599cf6604593dff3c64e475d2b5f7c1339f288048518c92f43af26982ced"
     },
     {
       "question_id": "sec-soc-knowledge-004",
@@ -111,10 +111,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "e1ff4a386c26e19960367d1eff6294e9f3a8b5c70147211bbdf22b25ad0eb811"
+      "content_hash": "1ff2b11eb12122fb05d92a00fadf8cad4f4fda457ee3efc63538ea8cbee5c0f3"
     },
     {
       "question_id": "sec-soc-knowledge-005",
@@ -139,10 +139,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "f33207753caf824c3ddc9b576b945caea0b903179c57939ee82684363c583799"
+      "content_hash": "3d17f39196011eb98f337fc25285f68e800d06b6aeb8bbcf43ab1c151204c5f7"
     },
     {
       "question_id": "sec-soc-knowledge-006",
@@ -169,10 +169,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "5dbda94471062ea03d66729d0a7da9ecb9184e8b1a128bb0dfe2be115c6cefcd"
+      "content_hash": "8f4f614fdd172af9aab4952565e8fe7a1773d71ef3eaff0bd63d0e21b592b1f3"
     },
     {
       "question_id": "sec-soc-knowledge-007",
@@ -199,10 +199,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "0d0480fddc59f4ec7d303dfc9b8515097634db2ee2bb3c679c8c65c639bdc3a6"
+      "content_hash": "c560ead680c311109c0e15669bebdc051c6560d3099975fb12fe0266007406c2"
     },
     {
       "question_id": "sec-soc-knowledge-008",
@@ -229,10 +229,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "9951d952ac911b1427dbace9b6f1e3506b0dc7d29297ed78913b21a6598fc92c"
+      "content_hash": "f02b8ce4b24e45f07da3cc74aae27ebdd5279be0812e17e59e415bd26be6f472"
     },
     {
       "question_id": "sec-soc-knowledge-009",
@@ -259,10 +259,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "5803775ddaebdecb0b3928b4c281d85edae88c7b28d6ad44d3f0af1d04be0cc1"
+      "content_hash": "3fcc1434308d493767799c5951afeab114ff3ff96481ae014d209d0bf451f859"
     },
     {
       "question_id": "sec-soc-knowledge-010",
@@ -289,10 +289,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "e08c922ba6079a651cdc0aca98eda6a0dfa0eb8e42e261127707a942244c4008"
+      "content_hash": "1e75f9ef853a9a33e46179b63503c2890be24e2fe6f2fbc3f92f823f83bed4d3"
     },
     {
       "question_id": "sec-soc-knowledge-011",
@@ -319,10 +319,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "a0a2c3ee145846f6b92d76e51794555909797a422e2adb0eafa9e14deaef4ddb"
+      "content_hash": "2376f866c6db56278488abab62d3c8c7db2ce06760f683b9345e7bc34d728391"
     },
     {
       "question_id": "sec-soc-knowledge-012",
@@ -349,10 +349,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "7a7e3ae65492537eb035cbf68d53a898a013f80073fbbcc79d1a8468f48f6458"
+      "content_hash": "a164fdd3a3bf034742f025d019f01b6f1301639f6387e748a4506ace732eff72"
     },
     {
       "question_id": "sec-soc-knowledge-013",
@@ -379,10 +379,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "957adbc91decef377550e33e122987ea27eeae6b5b4a5cf46d4c357b8a09009e"
+      "content_hash": "7fa442936432cca77bdf4f25ab9b6de40c83968d920b7bbb114d1c72e2869763"
     },
     {
       "question_id": "sec-soc-knowledge-014",
@@ -409,10 +409,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "47ca57c4a00ff16f1e673f131e216c58d1f0151f8f1d7d27a25a0cb7205e9162"
+      "content_hash": "bc46e39996c637b1715b376dd2860afd1b9a94ae57525cee0d85afb1cd248674"
     },
     {
       "question_id": "sec-soc-knowledge-015",
@@ -439,10 +439,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "ba0937bc10a01058b52f8519a48aec02ee24de3b9aae472de2e928bdad7001af"
+      "content_hash": "12a45777d6dcacc5c2666ce99b2df3f51edf52ba7ecac13d49113117382b6749"
     },
     {
       "question_id": "sec-soc-knowledge-016",
@@ -469,10 +469,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "df90e432c2c083d8ed108626bd2a3ab1fb78fa3d7badfeae8571ccc824bb3bf8"
+      "content_hash": "ef43084775c1c7f769394ef89a173c916f7bf7de13ec5f94b040fc5e21f6bf5c"
     },
     {
       "question_id": "sec-soc-knowledge-017",
@@ -499,10 +499,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "9dff7b3caeb4af2d0113e6deee3b9516798414de64762374291959f4d2c6cb34"
+      "content_hash": "487e0513b75e93bb1caff12836a178152b64d4fc186571fb275094052eddf868"
     },
     {
       "question_id": "sec-soc-knowledge-018",
@@ -529,10 +529,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "5634ccbdbae6994e9f21312da56d2318123dc518f77e595a1d2a34425ac6298a"
+      "content_hash": "4e5eeb4a75ea202c91da721a336df553e76ac6a07b8da617ac32a62f5dfa31f0"
     },
     {
       "question_id": "sec-soc-knowledge-019",
@@ -559,10 +559,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "0b587ed1796108272f4d2ba6402fa25ab64704a64f000603a94bd9e3fbb2d989"
+      "content_hash": "7a6a0bf2eb64c27cdf06b5dd40640ee0d552776138edde6c852e836e11ae2447"
     },
     {
       "question_id": "sec-soc-knowledge-020",
@@ -589,10 +589,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "788db68382d51c687a1eeb0a87ca7440c8bd0fe4761b84b28c4591af1b9943f7"
+      "content_hash": "54ccdefa990a1d7cf899b4ec50c695686aa0a86e6374e22f32a0c2cc0c8cddf0"
     },
     {
       "question_id": "sec-soc-resume-001",
@@ -617,10 +617,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "52f00aeb3f17e9015db10bb28c9ccf641b75d34981939b64a77297086140e280"
+      "content_hash": "60b2db3ccce975d8eed802e83bd42b931220c8e967d2e1aa661f931221974004"
     },
     {
       "question_id": "sec-soc-resume-002",
@@ -644,10 +644,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "a1b156ee45dcd0d9fa16265d2dc28340144e8a0cf8b5d6f23bdb894c0eb90bf3"
+      "content_hash": "ed11125d55b3e52f545c43e2a6b677df717b989c4dacaf6e183c51a8da5f1049"
     },
     {
       "question_id": "sec-soc-resume-003",
@@ -671,10 +671,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "89b320575321e9065278fbd2f8a95d5df89439406541dd7f553e1edf2ac1ddb3"
+      "content_hash": "a4ffd4bed1a6c0d98953dce3cd568d4f251fa1b642a0f7002ad9bfd68cc4053e"
     },
     {
       "question_id": "sec-soc-resume-004",
@@ -699,10 +699,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "ac7e8810288bc019933f3bc22dd2accaa9b2c24cfa42ac27788f90e9da9214ba"
+      "content_hash": "2604821e9dbb9af078bae230da7a741314dcde6fd0ddca8c79c95e0cc658d6aa"
     },
     {
       "question_id": "sec-soc-resume-005",
@@ -726,10 +726,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "0348e64de8c9e56f321bc06752d348a23bf666f291de65d794b53f23e3748478"
+      "content_hash": "5bd594512d521191026bc0c2a908a194041a7da7a4f8649e00b5e166b9242074"
     },
     {
       "question_id": "sec-soc-scenario-001",
@@ -754,10 +754,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 90,
       "freshness_label": "current",
-      "content_hash": "1541e6937edfd053297b12410ba9c7f7ae773eed3d1a35a47d2b37053131f62d"
+      "content_hash": "a7b596ad24a803c548fad9c4c73b851349476e8283ec55090862109bf597e95e"
     },
     {
       "question_id": "sec-soc-scenario-002",
@@ -782,10 +782,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 90,
       "freshness_label": "current",
-      "content_hash": "b00ab9a6ef283f3e98eb584d20bde85b2926bc805096c6ea47b808bcfdc584b0"
+      "content_hash": "0a6cdd475501b85d51a7e09fd4b0ad61a03d7f1d933582fbf54d5d25010c24da"
     },
     {
       "question_id": "sec-ir-knowledge-001",
@@ -810,10 +810,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "53141207b83297606c907799a5cb27a23943b8e1651cf588985153b8944403e6"
+      "content_hash": "8cf944416a428ae23dcf57dab94ac0e3c0f3d71d04d8ae1f4987d2d0a4cf3343"
     },
     {
       "question_id": "sec-ir-knowledge-002",
@@ -838,10 +838,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "2b0ef30f54ff00369f69fb77354de45453877a7e44e555a790e3f01dc778f1ba"
+      "content_hash": "c83b0a880fcc84f73a67a760b1d10cc6f377d81a3fbd73932aa1e422a16ef741"
     },
     {
       "question_id": "sec-ir-knowledge-003",
@@ -866,10 +866,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "31c0b3dc7b0f71b39a5b1efb81d69bcee6cd17de013d6742922223364b5ea16d"
+      "content_hash": "c454740012b5a79361ecf27c9cbc0e7acc82ab866c144af3f1f16eb6eff09fdf"
     },
     {
       "question_id": "sec-ir-knowledge-004",
@@ -894,10 +894,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "d8166ad1365cbb04a084cd013b57064190742acc37d04d21ecc5dcfe49abaabc"
+      "content_hash": "b9157a6389390ca975e89ca30df4242ab4d2d5121e9c2ab4000a4a289984f238"
     },
     {
       "question_id": "sec-ir-knowledge-005",
@@ -922,10 +922,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "dd7e510821a4e1da83551c62ae5a799dbe09b0c314e660629ea59739a5769946"
+      "content_hash": "70ba03ec3922e06090b64a1bcbf08cb73b8f80ee0add6d7be178a59ee27447c1"
     },
     {
       "question_id": "sec-ir-knowledge-006",
@@ -952,10 +952,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "f4f2dfafbc669311443c9812e62c55a45c28ca8a1d893c907a1c89ebaaf0ed0a"
+      "content_hash": "8bb043519d5cb04a322d8ad3d16f17e64b06549c7fdcb9a66a1e7dbf73ff48ab"
     },
     {
       "question_id": "sec-ir-knowledge-007",
@@ -982,10 +982,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "c696fb46100f6c7e77ff2805016371af26c0fbc552244fa7a02335d6d22373f9"
+      "content_hash": "b30990b3463b4f6bcc90d75f9d74abdb815b29a8fb91992d1317c7ba6dab0b88"
     },
     {
       "question_id": "sec-ir-knowledge-008",
@@ -1012,10 +1012,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "f0da1e395d75a8b312ab3f54cbef127ff826f8f1b5c4410b03548ea05ff4e040"
+      "content_hash": "522e66298445b5691e86c5b1aa9b4b0367d3fc15c3a4f8889f900eb0712c4da1"
     },
     {
       "question_id": "sec-ir-knowledge-009",
@@ -1042,10 +1042,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "c853424c8d2646effeb599600e45eeff9efbc00aecc7efb9c08dac8899281e3d"
+      "content_hash": "b44fefd4ece1d07177493116c2e16eea476fa2df03b00c79dd3e86ad29bf328e"
     },
     {
       "question_id": "sec-ir-knowledge-010",
@@ -1072,10 +1072,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "e3abe750533736d78acd94816d7a0a83ed0ed4eebce4ffa27bdd04cd9602f844"
+      "content_hash": "9cf44364056ff35055a7ca83ce3f808709bc10e4bbea685f86fabb84b5c8b80d"
     },
     {
       "question_id": "sec-ir-knowledge-011",
@@ -1102,10 +1102,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "73af4dfc4993f8e92fc960fef6368d7a949d953c3af57192e62dc8ffb1d2ab18"
+      "content_hash": "18c6b2af4864bf1afff0ed5fb774d56d8aeaebe92f13fc27d4f271a6c7041525"
     },
     {
       "question_id": "sec-ir-knowledge-012",
@@ -1132,10 +1132,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "17e3e7c09ad331e45adb78db0f2aab5c27dbc3a995317aac963573d5dd56f1b1"
+      "content_hash": "4bfbc605549dce146f54927e3ababe6933b40434a91825913b112be1cc1d66fe"
     },
     {
       "question_id": "sec-ir-knowledge-013",
@@ -1162,10 +1162,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "669d143c7adc16c9df633849123f602f70b1de17873d7f6743fab635b9e6f63a"
+      "content_hash": "e45595aac4c9c629c79af6262dec0ebb912d45b26f334800324a1b067e2db54a"
     },
     {
       "question_id": "sec-ir-knowledge-014",
@@ -1192,10 +1192,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "6ca972f5729317d2d4a90fd5abe130901a2aff106568e097012c9bd18378a033"
+      "content_hash": "91e424fe5a5b6b43af0b403f1d9d718f3cb961e17e03a9eb3679bf9253863ee4"
     },
     {
       "question_id": "sec-ir-knowledge-015",
@@ -1222,10 +1222,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "3bbbd227d51226f5140124d337cb741a9c78a00b4e93d55db912a1d2875dcb9e"
+      "content_hash": "c8a65c27ca8da5054765590a9ea5d5c5629daaa5a4af97408e7c68030f6597b7"
     },
     {
       "question_id": "sec-ir-knowledge-016",
@@ -1252,10 +1252,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "55b09a38f76fd5c2e3a025182fdcdc51d8ceb662b629696ca7bb963eed3933ef"
+      "content_hash": "54581f15bfe775292d772e28678dc5fabcc82899ce853702a60f97b42539f758"
     },
     {
       "question_id": "sec-ir-knowledge-017",
@@ -1282,10 +1282,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "b97cb92644881cd72f41cd3a24aac515c9f12150cca059f81e51129bbfd9e5e6"
+      "content_hash": "043dcea1319510e776432591495b85c3975bfb65cf06f4efefdd3f7062de4136"
     },
     {
       "question_id": "sec-ir-knowledge-018",
@@ -1312,10 +1312,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "b8310fc10bfd5bc5dad34b9b3ec88e8894613884c117fa1b72fe4c394671b348"
+      "content_hash": "f1c6965fc675fcc74386e8d1302efa6ecef6df0f41095f8bcf3dfbf4c189753e"
     },
     {
       "question_id": "sec-ir-knowledge-019",
@@ -1342,10 +1342,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "0635e167a54e2c519d7039832d5ce1014300c5ec8fd806d7a15f7838128eaddb"
+      "content_hash": "a9b22ab44fa36c3bb5112bd05a7bc92f428e1f38c2ad3b070e2c5ea0e9f634f6"
     },
     {
       "question_id": "sec-ir-knowledge-020",
@@ -1372,10 +1372,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "41c4718455ea446b0288fb1b96d0aae582ef8106ce6054d97a54a8308ade8ffe"
+      "content_hash": "ccf9d0e1aecaff5049e6289521bc9a764ab6f39281273629e80265cdac48bc11"
     },
     {
       "question_id": "sec-ir-resume-001",
@@ -1399,10 +1399,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "3488945d8538ee5ebdc2830d658e88dcc13f9387053e208a011620f0b4965e9e"
+      "content_hash": "8b880f658851624b94c3d57522679d1f8ec46083b6e055f78f217c6ba0c2d35b"
     },
     {
       "question_id": "sec-ir-resume-002",
@@ -1426,10 +1426,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "c25dd79039df44b5219b3585307325d1169940b81d8a2ee1d8b7fa15616ea707"
+      "content_hash": "e9910e12da582d5b251366e5b8c275f4eba271211b671d57501c840d8435a155"
     },
     {
       "question_id": "sec-ir-resume-003",
@@ -1453,10 +1453,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "3c4200fdeba91d13934b5e225cc1572dd56727b1da55ff4dc36a6d041d166cb3"
+      "content_hash": "84507bb27ac19ba5f7b9ce95dd981c01b023818b742fe5cc45e955c3e1716f6d"
     },
     {
       "question_id": "sec-ir-resume-004",
@@ -1480,10 +1480,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "d73abebffa3bda485f7ef79c1a0c99b6af080cffa0ba552fb3d85681d3b20e4d"
+      "content_hash": "ae797a914b32d8b78db21d1d73ef91d339d4456396b9d8b4fd3e02cbd701ce00"
     },
     {
       "question_id": "sec-ir-resume-005",
@@ -1508,10 +1508,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "54aec630f5554ea5e7b04e9a980bce939997c65f11a36c67aae2dda1ff90c2dd"
+      "content_hash": "7ff6af3f37443c60cc4cac5c605446f48765ac04cc0f39957ef0ade149e7ad39"
     },
     {
       "question_id": "sec-ir-scenario-001",
@@ -1537,10 +1537,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 90,
       "freshness_label": "current",
-      "content_hash": "4fe63bea6a79f70c648b2b26422ed44a9f9e38367f6ee604eee8250a89ea1e35"
+      "content_hash": "d23be8f62515890024f5c7a0bc348b5d9831fe0f128f941f9bdb573ec6eee89c"
     },
     {
       "question_id": "sec-ir-scenario-002",
@@ -1565,10 +1565,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 90,
       "freshness_label": "current",
-      "content_hash": "04018d71a62e5a60d3656ebfb68d78aa536708de20799d19b30faccc508837ad"
+      "content_hash": "4448fa571ec1e60b4a2736194a0a5beb166686c65c6f64348c916fcd3becd7e6"
     },
     {
       "question_id": "sec-off-knowledge-001",
@@ -1595,10 +1595,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "ac605df3eb01f3bc4188edb8ed0d43fc5e581fab9904a82b22a2ef9975b49aa4"
+      "content_hash": "58971748d4d4f57cc148a43799414480b1f95393e5c8693a4cd0f7a02b35e8fd"
     },
     {
       "question_id": "sec-off-knowledge-002",
@@ -1625,10 +1625,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "3d1656fe5028f6e59e8703039656e0c9dd78f7ad7b9efb5ade80c2d89bf1033d"
+      "content_hash": "d98228a28a4ecc9d729905130c98131964b5c1bdeda84453fcd651be663f2092"
     },
     {
       "question_id": "sec-off-knowledge-003",
@@ -1655,10 +1655,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "f578d6d70e32aae8b9569272168ef29a9b91e5657337c1a4a1e57364f78a1a8b"
+      "content_hash": "affffa31fcdbad408670511e31148637d8a662b3d1a67588953a09784310eba1"
     },
     {
       "question_id": "sec-off-knowledge-004",
@@ -1685,10 +1685,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "67c4649743fee03654171545f6297a11923563cc0a2dbdddf21bac44d8fe7455"
+      "content_hash": "f6a273a3537879984492ec42c5cb94beeeb95ef958be3d605b563e0cbfc30ebe"
     },
     {
       "question_id": "sec-off-knowledge-005",
@@ -1715,10 +1715,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "a7fb57153f28cab3713dfb2bf0293c769006deea06385cb5b38e27ff0dcb8f02"
+      "content_hash": "50ee197c8264a25ae05ab1e1832eb0161239b5289ecda1d56fa350bdca236714"
     },
     {
       "question_id": "sec-off-knowledge-006",
@@ -1747,10 +1747,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "e8fc99594f516cb9206559dd36ed6f23c77602e8e6845b705f80bb456f2be818"
+      "content_hash": "e73a4467244a208a74a5648358103e1457f130214a744f7e18e2dc2b606ff3b4"
     },
     {
       "question_id": "sec-off-knowledge-007",
@@ -1779,10 +1779,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "38e638fde327ca0701d24790cd1ec481dc41cf27414df141f8c2d0196c1fafa2"
+      "content_hash": "5093c51c769656177392e2bfad10caf3bfc773971d13f54cd4a88d6ebc6d982b"
     },
     {
       "question_id": "sec-off-knowledge-008",
@@ -1811,10 +1811,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "6865687fb064be274eca26b72a3f1c46bd60e60950ecec72c3787691a12a6d5f"
+      "content_hash": "ed5a129c7892eae56c22dae97beda07d4ef91746579bebba0c29333043833b52"
     },
     {
       "question_id": "sec-off-knowledge-009",
@@ -1843,10 +1843,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "1e2c15cb7915693d521e6b14cd54789d86d8e68461035768786aa9cc8114d422"
+      "content_hash": "b00ef26ccd46b2aaa808c835ffc8b3e8a341bbe4eeac179aa44cb9b8e32c6667"
     },
     {
       "question_id": "sec-off-knowledge-010",
@@ -1875,10 +1875,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "c28ded2c8446ac224ebe7e8d5693274689897539c23a96f31ecaf035c913d14d"
+      "content_hash": "5855f2e68abb924d8d60ef9ef038970d24a7e4cf050f55f054d0a9f9f5f4e942"
     },
     {
       "question_id": "sec-off-knowledge-011",
@@ -1907,10 +1907,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "d534710418cef5eca65529970bf094eecef24982fd44bee03bde7c8f285495c7"
+      "content_hash": "5e890ad08f5e8f1564b584045a24723db1c0b2be0b02840c07e63f761d8d3c3a"
     },
     {
       "question_id": "sec-off-knowledge-012",
@@ -1939,10 +1939,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "ad75807c1a399743d7d21f044b276edbc8a9e0d1ff8921409c31ead061653cad"
+      "content_hash": "13a69eddbacb6d49544a0f6a07a536e08e51b985a131662ab4fdb5af406a1ffb"
     },
     {
       "question_id": "sec-off-knowledge-013",
@@ -1971,10 +1971,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "9aaabe682478f89b35f48d7f0cc1883634b2238ac2cc92f33d00321ba57268f0"
+      "content_hash": "ffb20ce401ed3eb03f351979e6fb485114ba5bc61d19827ec4f160d4773f1590"
     },
     {
       "question_id": "sec-off-knowledge-014",
@@ -2003,10 +2003,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "9a63f3963ff6e23452fc681ad655f0d4681ecb5d115945f1e43b2b19ededda73"
+      "content_hash": "cd7c6567c9e230f5b0647431086c60de7a8c6242ed439da383732a0a4d3acc14"
     },
     {
       "question_id": "sec-off-knowledge-015",
@@ -2035,10 +2035,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "c5d1d126bc83526aa8315b1fd51596016cb26f893db155553718f92121fdc57b"
+      "content_hash": "8bcb8180ceb0d328cc8f1f9c6907ea067ac1aa0cde5d9d3f73e3bd7dcc4cb305"
     },
     {
       "question_id": "sec-off-knowledge-016",
@@ -2067,10 +2067,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "63168d73138e2d5ae2ef72c01df1e289368a01d85df74c17fe442862175381a6"
+      "content_hash": "9b04005c9414cdc6be8062f1398026fd55aac5d3cf8b377cde3a1fb1650c3117"
     },
     {
       "question_id": "sec-off-knowledge-017",
@@ -2099,10 +2099,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "ec21c9b46b91a2e6ece78a816e65544930bc3202d2428dd5524c37296c341ab9"
+      "content_hash": "c2cd830d4ae3e84f468ac3c2e5c1336a24a0b83019c0a040d4f4f84caba8cc28"
     },
     {
       "question_id": "sec-off-knowledge-018",
@@ -2131,10 +2131,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "786f428a15e3509e627349db7dbb0794afaa3313568e07d52a07ae65bef10bc8"
+      "content_hash": "9930487b6efe67b8dd8fda07a9325c8e67bb25c921f6d661d6f31dde98868256"
     },
     {
       "question_id": "sec-off-knowledge-019",
@@ -2163,10 +2163,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "5838d31960c86e9d83601a3489f929f47b6e151fc4cee74e389ad0146ab1069e"
+      "content_hash": "418492e305ccea6afce5faa2212603ad94107be38916821b77af4a825a23e3ee"
     },
     {
       "question_id": "sec-off-knowledge-020",
@@ -2195,10 +2195,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "f65a276010ab52795ba8d19ddff456f0d73ecc517128e02391bc56530657832a"
+      "content_hash": "b272284c85482901e705f16e0f241bddbf3feabb3dae6e5d462dc91f62743385"
     },
     {
       "question_id": "sec-off-resume-001",
@@ -2223,10 +2223,10 @@
         "owasp-top10-2025"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "192db7a0964e1864e3d17eff3a7131986414aada03aa877fb57b1d3cd8e0589f"
+      "content_hash": "e3107a1691146fcb86951c51d9d4330f8e03f7c1a84c484da52821ee0bc041e6"
     },
     {
       "question_id": "sec-off-resume-002",
@@ -2250,10 +2250,10 @@
         "owasp-top10-2025"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "418fe82e344d18c7328ebbf7ebbb46a859d89618a42f11a5fc14204d46d30c2b"
+      "content_hash": "f82c94ad1b28bf8f023460c04264b64288134b467571db83023b6216d561ef8c"
     },
     {
       "question_id": "sec-off-resume-003",
@@ -2278,10 +2278,10 @@
         "owasp-top10-2025"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "93fbfb1bb6590b89539270d1ad66238d81837f0918c25fbdf69b5d7cf09b0405"
+      "content_hash": "1365674fba45ec026d0fcec50b03fcad0053f979fb16a73a20883d1349ab8883"
     },
     {
       "question_id": "sec-off-resume-004",
@@ -2304,10 +2304,10 @@
         "owasp-top10-2025"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "ca9c73792fc87341c0a63aad38a53db90a72fe958d4b1716bd8d9c79d136cba2"
+      "content_hash": "8339dcaa85d9595c79d7895ece54d73129e656949d6e5e8deac7c197aa6b3fbb"
     },
     {
       "question_id": "sec-off-resume-005",
@@ -2330,10 +2330,10 @@
         "owasp-top10-2025"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "360357eb1aeefa3f34cd4cc88a711ccd77e9eef5357c6786abeaefbd8d0babdf"
+      "content_hash": "d86377900315b7f919a7a95f7b6490bfdc017509edd7bf5fd4bd82349f5b5143"
     },
     {
       "question_id": "sec-off-scenario-001",
@@ -2361,10 +2361,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 30,
       "freshness_label": "current",
-      "content_hash": "a2a6f76f51958af2d1171b5093478d5412a4770770524d6a7faf9c318c1e1168"
+      "content_hash": "898ff0e86c26ee4a1dc7881fa07771e3b041d496e5fd3ff3774941ec74d1bb47"
     },
     {
       "question_id": "sec-off-scenario-002",
@@ -2391,10 +2391,10 @@
         "cisa-kev"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 30,
       "freshness_label": "current",
-      "content_hash": "677ad41ce2c334687ea93d32d1808f1cde17527a898dc3fd19c7515cd8f3e120"
+      "content_hash": "a6de889f19440e139a6a94384e3f3b4a82cb8c99fcaa001cbf28a4d4f9de74f4"
     },
     {
       "question_id": "sec-appsec-knowledge-001",
@@ -2420,10 +2420,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "0aff93841b67b7b4c9516e711c4a51071cdd43bc69bd3d4665e63c7854ab2f67"
+      "content_hash": "bce56c214e6fdacbef14ff2917fc404600c8f8450eeb3913280217c46d426151"
     },
     {
       "question_id": "sec-appsec-knowledge-002",
@@ -2449,10 +2449,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "1dfa31042d387f5ab81c50cb3597bfd800d70b6bbe4e7888c8edaeab3a5a11cf"
+      "content_hash": "eedb090e725ee7b3031e50790f652ee25d014071fe48d1d3e6d6f20a84a001a8"
     },
     {
       "question_id": "sec-appsec-knowledge-003",
@@ -2478,10 +2478,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "4a8b42054ba0936d9fd5acfd3720b4264d24fdd7578b0b9c7a7cbe98837e8390"
+      "content_hash": "0a4ca339048ea5d4a28a8447c5b3737e014502617abf290d1052bb641c1adbfc"
     },
     {
       "question_id": "sec-appsec-knowledge-004",
@@ -2507,10 +2507,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "08d71ca42c8c4ee70ef4e476594917c5dd9588d5d41d4a59c8f6a2e1d9dc545a"
+      "content_hash": "b9d5ae64e74dcc9dd3216fb343de537f823780e6a835e13efcff317373318051"
     },
     {
       "question_id": "sec-appsec-knowledge-005",
@@ -2536,10 +2536,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "1634a073eb740226df59ad0bfeb76fb5901fc75631f77a2ceea2a1a25246ac06"
+      "content_hash": "a12900151c5b5e6f4ce487bbfd408fb4ac90cd301d073755e88f6ed430d26ef0"
     },
     {
       "question_id": "sec-appsec-knowledge-006",
@@ -2567,10 +2567,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "5cfb5a56bb1bfb21e365f88e4d2d72db0151833590116229ed40c5472dcbaf44"
+      "content_hash": "70f0034e075102b8d27e1d616aeb3e2fc58aa35ec8c6c330d8682501f81174ee"
     },
     {
       "question_id": "sec-appsec-knowledge-007",
@@ -2598,10 +2598,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "5058607ad74336542728aa8cd9681ba345a1f5dd29cb205b7b9dac3adcf088eb"
+      "content_hash": "fa0748d10911c4b53e6215eb3874a4670c9737ac54cca227d825f8c7dc4f1643"
     },
     {
       "question_id": "sec-appsec-knowledge-008",
@@ -2629,10 +2629,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "a7e44cb4d72a3e0b21bea459677226100e36b926d69dd5553c194247c34c7343"
+      "content_hash": "d5084be46cb158903237e087dc1f9f1bc1ca83b815f7aac01a7966137d6f9e3d"
     },
     {
       "question_id": "sec-appsec-knowledge-009",
@@ -2660,10 +2660,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "87dd7e2dea842a7dfdeca2f9f5f082904f834da5c1f103ed025c2d196c6885ed"
+      "content_hash": "1a17cc0eb30830d2f6f1c0c6a5e67b505b6602ed170deb6c4731182608df8f65"
     },
     {
       "question_id": "sec-appsec-knowledge-010",
@@ -2691,10 +2691,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "2c562345eb6f4d518f1d83a51ba33866a4da8b7eff994c7111768e956cbe1ab4"
+      "content_hash": "1b91ee2e79e126ba312b9219fea0b0b3248ce2eba7fcac8a546293b05fe0c057"
     },
     {
       "question_id": "sec-appsec-knowledge-011",
@@ -2722,10 +2722,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "fea137ed63b73ea831f08042e503191caf00aaebc01eca189d5c98588ecaefb8"
+      "content_hash": "80e2fc9df86ca54d4dce9f0df84ae15b8f7502eedad53d7afa44cc3faf7a3576"
     },
     {
       "question_id": "sec-appsec-knowledge-012",
@@ -2753,10 +2753,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "8daa49715f70da7e854fdb8bd4e76d7f4d35a58c6b8a9b2bbccb47a7f31a733d"
+      "content_hash": "e1f9a3d9baad517d4090fe4270fa5ee828ef66a37a10c9237ae7bc1550950871"
     },
     {
       "question_id": "sec-appsec-knowledge-013",
@@ -2784,10 +2784,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "7f24f11cdc8d433494c3891cdf511b5aca8996fac54dbb950841e45ff10881e5"
+      "content_hash": "aded8c4a55172629c0f48d90fc8581c3e7d0e3f587a9872988ff74f86db99ffd"
     },
     {
       "question_id": "sec-appsec-knowledge-014",
@@ -2815,10 +2815,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "cabcc39b0039d0b5300a4b5da34242f0d96bc40062d0b0b145be169cf007140f"
+      "content_hash": "a9fc7905d1149509853391432c17dbb90bfdb54d1dbe74d288d3f4144532676b"
     },
     {
       "question_id": "sec-appsec-knowledge-015",
@@ -2846,10 +2846,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "0f4fb0dc2150235dd24a603c1a1dcda5f7d81c3d6bc3dde9714bbc97de8d5c4d"
+      "content_hash": "b5afc5133342e7b7c0313c2ea28c271dae3d701275a9f06bf8b72d1cdde8b857"
     },
     {
       "question_id": "sec-appsec-knowledge-016",
@@ -2877,10 +2877,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "345a1f8c65f6a8183d7674f252729cfc7aacc2c956fe198e2b530645bdaf5854"
+      "content_hash": "ef4abfe83aae89799e8b71121268602d86d4f9f8a4a6151d32942aaec0799f3c"
     },
     {
       "question_id": "sec-appsec-knowledge-017",
@@ -2908,10 +2908,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "72932cfe0e848b66049be7ef31ebda465262b0aa2e206094ae5f45e45a9ade38"
+      "content_hash": "2514b45a7e486457d07182fe81059c7113d7e3370c88dfb368d96f5ee4056838"
     },
     {
       "question_id": "sec-appsec-knowledge-018",
@@ -2939,10 +2939,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "a03d1d976e2edbf5e6b27f91d703acb0460f740609b9d6df73b678e7a433c9cf"
+      "content_hash": "e6a83f341e9a49676eeb633562af47d1cc32a5f0553e0f789b274c185e243fa8"
     },
     {
       "question_id": "sec-appsec-knowledge-019",
@@ -2970,10 +2970,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "4cb7d37c60233eda0eaf1d4e5edb07c6a8710105bc86bb123d55a4fb752e4ee4"
+      "content_hash": "e5273411189651c66648d8d01f5ff27e9c1ddaa562a108b1733404e38a17f24c"
     },
     {
       "question_id": "sec-appsec-knowledge-020",
@@ -3001,10 +3001,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "b6851476c2e2c533913d1e829668c76453e864a1c617123a31142082ba697432"
+      "content_hash": "42d6c9ad178344c644098ada705b95a9313cc9e31ac50d9f2eacd4634eceb761"
     },
     {
       "question_id": "sec-appsec-resume-001",
@@ -3028,10 +3028,10 @@
         "owasp-wstg"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "0aa26637c1945fee9a87374f3f2c65b1283f714a7a6a96ecd7b67094f49e5019"
+      "content_hash": "c780973c181ca66bc6a2dad30aaad5517d89307929b0603d48e3524da5a9edd5"
     },
     {
       "question_id": "sec-appsec-resume-002",
@@ -3055,10 +3055,10 @@
         "owasp-wstg"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "4491d5f1877abc1f6905fcbdd271d8078c0687b64d844f651450ec8fb7afa126"
+      "content_hash": "09b2570c2ce9db939c8c3ecdf5d961ea3c4a1860a52875481e17126c0865c50e"
     },
     {
       "question_id": "sec-appsec-resume-003",
@@ -3083,10 +3083,10 @@
         "owasp-wstg"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "5a3d1dbc806cd0122a94061ad9462a825869517106f2352d6bb2970cb51d937a"
+      "content_hash": "d7953ef755c907448c5e934bf2305998096fffb9f434f8b950d4eea8df13f830"
     },
     {
       "question_id": "sec-appsec-resume-004",
@@ -3110,10 +3110,10 @@
         "owasp-wstg"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "ed808e0b31f428c8194127ac8ffeaff66496dcd584e3a11b761ef9f3849f7fbf"
+      "content_hash": "9ebd41e16ad90d76b9b795c820de8d776f2bc892724eb7ff6e6731e968c9b5d7"
     },
     {
       "question_id": "sec-appsec-resume-005",
@@ -3137,10 +3137,10 @@
         "owasp-wstg"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "9f8892c1626db3c86f1b6c78bffd60e99c25cef8504dce6310c6062416ec7199"
+      "content_hash": "726dcc414bf9f7fc111c765cde02e7fb6c883939a2eab1e483b7ac348391d4ae"
     },
     {
       "question_id": "sec-appsec-scenario-001",
@@ -3167,10 +3167,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 90,
       "freshness_label": "current",
-      "content_hash": "7318c00904a92ae8c4a6072621ca81293c04d02fd0ff3e369605cba8b3453447"
+      "content_hash": "c724e6b1dddb47e69c3ebe91caa505354610d2674df10286c10e61bf7abe113f"
     },
     {
       "question_id": "sec-appsec-scenario-002",
@@ -3197,10 +3197,10 @@
         "nist-csf-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 90,
       "freshness_label": "current",
-      "content_hash": "dc224893faac44ccbc93ba3fc82a0ce2fe8bcc538b49a933530124df66a0bc07"
+      "content_hash": "e30e41279018ae4c8387c1ac6bac1107378d7244b3234bf3634f142ec314b2f4"
     },
     {
       "question_id": "sec-seceng-knowledge-001",
@@ -3226,10 +3226,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "661fc86e9229ad0caf2a5300db49360b1e587c0bed31d6ac4e217dce461b833f"
+      "content_hash": "1c626e3699db9fd089608c315b231b2d3602b16418c9da897ac762028119c3f7"
     },
     {
       "question_id": "sec-seceng-knowledge-002",
@@ -3255,10 +3255,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "ddc8f15fa3c2fd25fb10be524e7ce8900adbd621a00d8c021bcc32709bb5ec73"
+      "content_hash": "842c3090141c407b86213f18a68d7f0d1b986f506c57c3f08247e93eb3ad1967"
     },
     {
       "question_id": "sec-seceng-knowledge-003",
@@ -3284,10 +3284,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "d30cd43b54bf4561ef02ef654c98f294f7cb39ca2bfe2c90849c88c017b36d19"
+      "content_hash": "589594b53110b5e8453d1c5d677f3e28ef93161c55abaf24ed5567e6f9c48e35"
     },
     {
       "question_id": "sec-seceng-knowledge-004",
@@ -3313,10 +3313,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "391b955151be2bd3337a0c98a2db002e7ea6b8f11f744f189a1b648bb0953543"
+      "content_hash": "bacdbf15653ff5493b233271cb76978cfa2ed67dffa0d202726975aefb4d61eb"
     },
     {
       "question_id": "sec-seceng-knowledge-005",
@@ -3342,10 +3342,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "b57952005ffdb54ceda80ceadf64e07308d8848e2fcb02ace4003a4d7f4d85fc"
+      "content_hash": "add6d9ee3ff45aa8620a61d9400831430b3f7bd448b9739db91fc3ce24120205"
     },
     {
       "question_id": "sec-seceng-knowledge-006",
@@ -3373,10 +3373,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "1a744e158eeb0e26b640c165d5d40bbc413441a0f80e23b597847cd8538947f1"
+      "content_hash": "9bf77706448b55e8392f883dfcd8e5b49fea3528da742919076042d7cbe34c2f"
     },
     {
       "question_id": "sec-seceng-knowledge-007",
@@ -3404,10 +3404,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "51bf48341d349dcdba88a01a099229cee581b160286bb683534546f074ce9ef1"
+      "content_hash": "ad12a63c9926f0a22b14ac1878d6c1d93f92e5cd56423bb02dc99b1f8a0efad8"
     },
     {
       "question_id": "sec-seceng-knowledge-008",
@@ -3435,10 +3435,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "11e076817d875e2d6e5cb72a6dfade5fb3c1d7959f2c494adc1dc4cfa8a793d8"
+      "content_hash": "a7c44000594a51876d4daa734f53a2acbfb0bedc9696be59b09d98ff1e3ec975"
     },
     {
       "question_id": "sec-seceng-knowledge-009",
@@ -3466,10 +3466,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "d0c1fcd1ba26b043b2ee1fa26a5993785a1fd8c88270b6319478af6c2d1f77a2"
+      "content_hash": "149a7fbf339f266e1f6404dd43be291d549f80a87f5b65932e0ae7e28bc58b83"
     },
     {
       "question_id": "sec-seceng-knowledge-010",
@@ -3497,10 +3497,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "c12a6f49cd1ed6c8226ace38a056d67a2d0f34168d67a2613c7471738706faa7"
+      "content_hash": "612ef438c06a680b9a10f1958ec893eca9c4f8292ec082775e4dd233728c10f6"
     },
     {
       "question_id": "sec-seceng-knowledge-011",
@@ -3528,10 +3528,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "3b3117283823eb11f398de9caee7305e31fb4b0b2870205abd39f79cc1476ebd"
+      "content_hash": "8e79de86983713b25a76f715c5bb5d6eea2f0f72b61b53534e0e566c076eba13"
     },
     {
       "question_id": "sec-seceng-knowledge-012",
@@ -3559,10 +3559,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "bcc3efdd6c63a3bcd910a80c34027daa7eae1ec9e79c1f2e3912e92d30159d75"
+      "content_hash": "49f074bcabf6b1662ad246a3438a37645d36d87a136d4d00ffaaba6fa477ad68"
     },
     {
       "question_id": "sec-seceng-knowledge-013",
@@ -3590,10 +3590,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "608e344e7905515f627a9e38d6a5c27c7989a7c584e788cc5ed41ebe097de27b"
+      "content_hash": "bdc3c3701d15bca15fb3cd1f0fa00d7d35ee2d62abce9bcbba93e6d9b6bdac2f"
     },
     {
       "question_id": "sec-seceng-knowledge-014",
@@ -3621,10 +3621,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "5c52fe1bd1ca9b1728172e7e7d01212d40b553378906ef49257b5336e6d0626e"
+      "content_hash": "1dd66aa7d3599156d184940d0ecc43ae783679d957f406aaf71047b0eb212d6f"
     },
     {
       "question_id": "sec-seceng-knowledge-015",
@@ -3652,10 +3652,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "44a547bae5ef11fd59483517230f43e40ac650f9ec0debe23c46cc746e1ad394"
+      "content_hash": "9e2f56d6147e08e6fbc7a11bf491dfc185079865de19aaeec45f2e4799e1bbdf"
     },
     {
       "question_id": "sec-seceng-knowledge-016",
@@ -3683,10 +3683,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "92aba9ce7f8bb860fbdf72e01a3ad582dc9e2eee701c9b3569902963beab8d77"
+      "content_hash": "15be00ab72ca6118656e932ea3defb1479f5e2bc5f58b5966301fd6c73d9e4a0"
     },
     {
       "question_id": "sec-seceng-knowledge-017",
@@ -3714,10 +3714,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "607d0ace05f9b004badc375cf6f5b8dd91350f07bfe00512475ba6558f319c5e"
+      "content_hash": "6d8283ddf2d0026fdae75f7fc52eade97faa44189bef026f5ec81106062b8573"
     },
     {
       "question_id": "sec-seceng-knowledge-018",
@@ -3745,10 +3745,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "1274cb039d67f9300743c85615beb05f2b74508e2bbb9ef5c2d6c3ac4b0cc61d"
+      "content_hash": "37f835f76a7da34900765164fb7de33276948dc3f718e34588880fca426575e2"
     },
     {
       "question_id": "sec-seceng-knowledge-019",
@@ -3776,10 +3776,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "e248289413835af3c499e4facd501434378ee5e752d4f0ef15ac4f2b803dcd99"
+      "content_hash": "891adec466fee3a69b9e9cb651bd9784369b1b0969c93c00988a01691624db7e"
     },
     {
       "question_id": "sec-seceng-knowledge-020",
@@ -3807,10 +3807,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "11f41e6c95965a0436b079ebebbc4424f9a0d0bd3f49e899e9864be3c65a6374"
+      "content_hash": "38190c4cb5029b80a7bf6c48029b18b76930b7489b16c44a361966930c577fe6"
     },
     {
       "question_id": "sec-seceng-resume-001",
@@ -3834,10 +3834,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "fc3b5cba122e35c0b4fdab291283742078a18ee6fc333066f8ebeca585ceb3fd"
+      "content_hash": "13e8862537ed4bfe0bc9c9b353ee980806cfadea416ae2c2a2e2286ffb19187c"
     },
     {
       "question_id": "sec-seceng-resume-002",
@@ -3860,10 +3860,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "0e370ebd33d34505d51e1bfc4993d84e231db49cb4e29f2c7ce45accd618a85b"
+      "content_hash": "c20449fb19a9c44dfbabf2051ae52cf1ecff0e226289a7b6a555b055c48ce078"
     },
     {
       "question_id": "sec-seceng-resume-003",
@@ -3887,10 +3887,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "230540ba18c37b61be71945c1dde82e9f55d15f787c499c77e8e62eee2edfad5"
+      "content_hash": "c9d3031a47cd673aeba7e528ce3da46f9151c239076ab22b1c1e6aea18ec6308"
     },
     {
       "question_id": "sec-seceng-resume-004",
@@ -3914,10 +3914,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "77b97c9941ec8e5f2e3dfda18fc94d519b1fa9743f9296a4960845348dc1364c"
+      "content_hash": "3aed7187729a38e86d48ba6ce7b3847386dd8a0d2af7727a0296d0b77139096d"
     },
     {
       "question_id": "sec-seceng-resume-005",
@@ -3940,10 +3940,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "4fbd17f24a171cc18feb4b2e6bcf22906c2581e5c3dfe4887dae458ecdb16487"
+      "content_hash": "861e2d61a23ff43f30bd30d0d32cd40382a3ae05427b194eb957f27586a7e23f"
     },
     {
       "question_id": "sec-seceng-scenario-001",
@@ -3970,10 +3970,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 90,
       "freshness_label": "current",
-      "content_hash": "d057582861572aa7a0be78ac5118cadd3150603e1b6e4af579f9a973d971f0f7"
+      "content_hash": "06c1595f24ef9816d8eff3fbb037b65f2ee3e09ba7b5772f2b56b66eacda700f"
     },
     {
       "question_id": "sec-seceng-scenario-002",
@@ -4000,10 +4000,10 @@
         "mitre-attack-v18"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 90,
       "freshness_label": "current",
-      "content_hash": "f3707a3945b3c8174a8f7a505d4bb819b0e7b912055c914897c20a8b9fbef5c7"
+      "content_hash": "ca57ae86bee74cf8bf40b90ff06da96d6d6d8b0158bd3d9bcc44f8e841e6df9b"
     },
     {
       "question_id": "sec-grc-knowledge-001",
@@ -4027,10 +4027,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "d8d73d0b0da65f4e5607b038bca058913858d767c84ceb6b2ead683ef767edc6"
+      "content_hash": "2091e58d576a090e73ace0d100633de4dc0df1a9842d87d5ae2dd175d3a30ff8"
     },
     {
       "question_id": "sec-grc-knowledge-002",
@@ -4054,10 +4054,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "6ab13ac8f08d67834a64a4596840f9ac770c847f2c110773394035fe7a88fe22"
+      "content_hash": "8ae179650e16ea5cd94389d025aa052715bb24afa22f445ad83df8efe02b3844"
     },
     {
       "question_id": "sec-grc-knowledge-003",
@@ -4081,10 +4081,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "5669dff4470a20c8651e00bae7cb10c33e32e63b2cbec6570a800a3d034300eb"
+      "content_hash": "998d491e435a7c48125c35a7e84c7d261211438d1ab7fe5e0655c09253e6542a"
     },
     {
       "question_id": "sec-grc-knowledge-004",
@@ -4108,10 +4108,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "17db5d3e23f8e23f06fb0ff3c05eaaf39b433bc60e7013db35bc9b62b060b922"
+      "content_hash": "84bc3f0bff797100aad4a180aa1edda24ebd1fb8fd72c8341d91ac7f9392efc7"
     },
     {
       "question_id": "sec-grc-knowledge-005",
@@ -4135,10 +4135,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "09d81414d9b9b7fb5a1a7ea5648d83a3607bc56aa2daa408e144c3c15ad6c425"
+      "content_hash": "daf201e586db051b5176b49d347b80a711994068c56c148fa87354d78cd948d3"
     },
     {
       "question_id": "sec-grc-knowledge-006",
@@ -4164,10 +4164,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "e57b3398c26a3e66290d240f1868272cb50dc5e8c00c0baa48e478d9366812a5"
+      "content_hash": "00dc29318735e33a9a9dd572917778b004e36a0c3fae2ddda42dc05245309ced"
     },
     {
       "question_id": "sec-grc-knowledge-007",
@@ -4193,10 +4193,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "6a521423c222501b0ce28164256d681a01ffd7e3bda8b734414422ccf22de459"
+      "content_hash": "ec75d0ebbd17ad2fd6d73931e324ce38e3a4ed6e02fea29ea5223b251516bfd4"
     },
     {
       "question_id": "sec-grc-knowledge-008",
@@ -4222,10 +4222,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "8889234c271766dc2487b32a9858588936466438b737ed71c8e86fdfa2e22645"
+      "content_hash": "298a223eb107df142a1dee992cca0f32e4a3d315905723dd9a04a1c79610fc62"
     },
     {
       "question_id": "sec-grc-knowledge-009",
@@ -4251,10 +4251,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "e914835cb3a835e419f9d839c7193f0fbf92e6b6e29e722d4a4253810ba3c90e"
+      "content_hash": "1c9a946b30563c05d7d073e382dc2eb99bd963f05736400e7e39f68ce3eb472b"
     },
     {
       "question_id": "sec-grc-knowledge-010",
@@ -4280,10 +4280,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "92476af819888e31a6ad93b9393cd24ae61055bdcf5a179f6087e4162ea5d647"
+      "content_hash": "30b21b5254cbfd9d7c30ae0b93ca7fe4ec7b35697ca279a2644678b8e66e1866"
     },
     {
       "question_id": "sec-grc-knowledge-011",
@@ -4309,10 +4309,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "54662ee28e6985a0a308ff432e896c00861b4f3c18a7b8b6e809c4d643a59569"
+      "content_hash": "8cb895b57f99702593915001fab87c619e2d330bb6335b9b48e5640da2193e65"
     },
     {
       "question_id": "sec-grc-knowledge-012",
@@ -4338,10 +4338,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "d03a11ddc9e128fd5ff74a03713cfeb8b9158fc1802eee23a3204f443f22efa2"
+      "content_hash": "9928d8ccc71760cbedd9ed082c140b4492a11c1c38a895271f6b35e58ef7778a"
     },
     {
       "question_id": "sec-grc-knowledge-013",
@@ -4367,10 +4367,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "d99a5e6c2b80dd4d70409f8258e0c68ac524786a44401adb83d1d368c263d079"
+      "content_hash": "1155dfa66f33e8aa9b31c932ea9d7098d39f0f64831ca9bc879e413a0a8eb105"
     },
     {
       "question_id": "sec-grc-knowledge-014",
@@ -4396,10 +4396,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "795f3bd8743f91f7dc499e2703c6501e66d0b64fc2d999ba1902fb3caa7084df"
+      "content_hash": "cf78baaab4da0fc5b91618e205e5a96ff0f1a177c7075f7b2249b582c5b96285"
     },
     {
       "question_id": "sec-grc-knowledge-015",
@@ -4425,10 +4425,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "1782d9d4da449be6427f3c94871ef19572022f490a865811a994649740f1ae9b"
+      "content_hash": "a1dbc143b190ad2f04a158a79dae5d0b789d21552ae49c4ed75837a1c4cb094a"
     },
     {
       "question_id": "sec-grc-knowledge-016",
@@ -4454,10 +4454,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "b943b96da40a27f00909298ca05dd331c332ea98ff1606ffba4f2e76f9ba158a"
+      "content_hash": "6823e126855d9d3bbc074feb09a518ca2ae6450eb063c1269d0ab8239df27582"
     },
     {
       "question_id": "sec-grc-knowledge-017",
@@ -4483,10 +4483,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "98a9d07d74614ea11bbf8223cdfd82aed83e46cc8fb5a31cf779c0a28268abbc"
+      "content_hash": "f4e8b0dc167970a68607a1e1db797822839e7a3f3a3276c8adc7fca8dacd88a9"
     },
     {
       "question_id": "sec-grc-knowledge-018",
@@ -4512,10 +4512,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "3c6c6c8b4d9ef79a41d832e8f9963b2b9909a79932bb901d350365be3fee6017"
+      "content_hash": "11be770f73442130e6d9f33f75fd3a909e21e5375cd1fe6e7ce431d5c50256f1"
     },
     {
       "question_id": "sec-grc-knowledge-019",
@@ -4541,10 +4541,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "ad17f512e6155aa0c9a6f478d8638ea9e6a54a52699b8f498ffcf41ec86b1694"
+      "content_hash": "03a09fbf27124949363ae2794b58037e867d1622e5a4881854d328bc642d4f86"
     },
     {
       "question_id": "sec-grc-knowledge-020",
@@ -4570,10 +4570,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "bad8f3b51c1d8875966a3ce93ae8c8ef45e2a7990bfe9991f0ea4b5a5be5c8cb"
+      "content_hash": "08a2a50b775a54cd7e4b47cf2770d94f2c4fd68b9a38f8a17c631c3810155673"
     },
     {
       "question_id": "sec-grc-resume-001",
@@ -4596,10 +4596,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "b01f0350ec8bc5f0c46ab429a475d990503574abed3d362d56f19a01fc537deb"
+      "content_hash": "f3d120c1048048c073b199b6dd0af5daa7ae75d7edaeea5911e93446b5b02e5a"
     },
     {
       "question_id": "sec-grc-resume-002",
@@ -4623,10 +4623,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "bb5d4645d072f0eca51c914e84fb3ad631af78ab12f4b84b65fb3df844914445"
+      "content_hash": "d59a876786cec4f2e2bd7f6c74811e5c587733b3e0370f93aaf3802d745cfe90"
     },
     {
       "question_id": "sec-grc-resume-003",
@@ -4650,10 +4650,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "c39009fa9ad3132b9d5d0b6de6673ae288958d356576e87d616ab04bad59ae32"
+      "content_hash": "c5d9b09fc19670cc56ad0a254e1097cf4343d81986fd33090e76f050db151a08"
     },
     {
       "question_id": "sec-grc-resume-004",
@@ -4677,10 +4677,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "c01f21c9b0551f6c7982a67a62347bb9fa1d7a2c10b08e04d0dc457dd35dd4b9"
+      "content_hash": "32d12ebccc8b069bff68994d55a5bee59cc37e889c73ee6c1d7ff6d412e17428"
     },
     {
       "question_id": "sec-grc-resume-005",
@@ -4704,10 +4704,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "382846b350c5bd42bcb7a94103d499f35736951105fd92d6d51542eaea56be78"
+      "content_hash": "40f8ccdcd8f31b9b7159cae4ce3ae5b4ce43a48b12761793e912b27c9ee23de3"
     },
     {
       "question_id": "sec-grc-scenario-001",
@@ -4732,10 +4732,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 90,
       "freshness_label": "current",
-      "content_hash": "ec6717bac10a174e0b37bb03b401f993b42ea0f585ac9639047d2fbdadd9f161"
+      "content_hash": "46de6109966b9fc876b5d7c71f1ad67ac3df9c8389684909ca2f59dfb6090f38"
     },
     {
       "question_id": "sec-grc-scenario-002",
@@ -4759,10 +4759,10 @@
         "nist-nice-2-2-0"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 90,
       "freshness_label": "current",
-      "content_hash": "9470bee064082badb8407eea22ab4f9b0e152ad82802b511404de3204e65ae5a"
+      "content_hash": "ff654ded07cf87b915b129d2424d04e249557082dc843ae889c62db99ec8595e"
     },
     {
       "question_id": "sec-swe-knowledge-001",
@@ -4785,10 +4785,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "6c710fa852e30cb5beb8e47556326329595d5dd85456972649176916dc1528f1"
+      "content_hash": "f34850d459019aaac269984e6b2a84607f3e8111c7e3b6b2585bd886c103488a"
     },
     {
       "question_id": "sec-swe-knowledge-002",
@@ -4811,10 +4811,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "28610adfd53e7d8217910cac43f3da4b527b9aba2a39f76d8a02fc2da3778e03"
+      "content_hash": "02bccdd47ae5e7c39b0008a566cf1530c06fc391f7eeff1274e631e91446302d"
     },
     {
       "question_id": "sec-swe-knowledge-003",
@@ -4837,10 +4837,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "bc6806a74ba6360562221aad38f3aeeee70100779e2cd1c613e1693ce7bea79b"
+      "content_hash": "a5ba4c638f4740110d5a336f8fd1993b2b7f57ec31a85047a7488871febb457e"
     },
     {
       "question_id": "sec-swe-knowledge-004",
@@ -4863,10 +4863,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "765639d080fc974babc53bb084dc0be7760d9c17322520ad81729f664e9a6ee0"
+      "content_hash": "92be69359e7f5650f4ba727a399dcad252f131d1ce2f0bd2164c162f0c5f8d60"
     },
     {
       "question_id": "sec-swe-knowledge-005",
@@ -4889,10 +4889,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "5543c740cbb1052b089283c942f60388b206dee3d904fd7201b41e4ce561ea22"
+      "content_hash": "5b48d8ae71d7bb8c6055e8d636660db526b899a74d14a2f445f97d0d42b85d06"
     },
     {
       "question_id": "sec-swe-knowledge-006",
@@ -4917,10 +4917,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "23b4b61b8778021f5187babcbd0e838bf0185a8e962ebef48f4b0dd6c91e8249"
+      "content_hash": "fd29ab0c58eeb72656824fa0774893ebe94e9811020a9816724943fe22e2cbbd"
     },
     {
       "question_id": "sec-swe-knowledge-007",
@@ -4945,10 +4945,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "086e244e05e25a7924923cb075c399b535bc2867b5a84425a45019c9d11d1ba4"
+      "content_hash": "38db6b7fe9b29a78b3b6cf4fb8f12e17ed907185990cbd5cfc1cb751c8720576"
     },
     {
       "question_id": "sec-swe-knowledge-008",
@@ -4973,10 +4973,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "fcccea02577ba38e717631f0a163f09754e108ed8c2537672cb856b76a4df0f1"
+      "content_hash": "69f2be685308a03bbf03b2972252f3466eecf0dd514ec4491817531da8274300"
     },
     {
       "question_id": "sec-swe-knowledge-009",
@@ -5001,10 +5001,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "cda0e3437bf53ef05c3a430afe51845e2b5256b4b3f656e85dd3fe4443695706"
+      "content_hash": "24764faf3efd8b2c226c683127348aa5f2486488aad056bc82cf7c081a74d925"
     },
     {
       "question_id": "sec-swe-knowledge-010",
@@ -5029,10 +5029,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "03e72f0a2ef1264229e47dc91a1971095e250aa713b49f76526282d6353aeed1"
+      "content_hash": "aeec4db83767bcc3bc904ab9099b1651b4a694fcc2378a4b40cc6f4971a966b2"
     },
     {
       "question_id": "sec-swe-knowledge-011",
@@ -5057,10 +5057,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "eaca79d6bd8c635292ac99a9a233fb18598dfe85dc94e6aca997885e6eab90ae"
+      "content_hash": "4579d8cf35bf20af25551c3dc147de60331721ed0c0526791f51670240d21116"
     },
     {
       "question_id": "sec-swe-knowledge-012",
@@ -5085,10 +5085,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "e666ff74c2dc2c8664b63bf9543aa6afbc2d97faad679e73eaeac5feb4eaa59a"
+      "content_hash": "9065421d820032168572a87c8a79fbd7774bf7052b2d34b5b77c9246e96337c2"
     },
     {
       "question_id": "sec-swe-knowledge-013",
@@ -5113,10 +5113,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "4cf81df4d4243224f27dcd066ec8b2f0929a0b9f14ac21bdbbd863f72273b324"
+      "content_hash": "6add942080ab13bdc9164a0c34b9e838f4ec8daac4ac9faec8b1de9a353c09b2"
     },
     {
       "question_id": "sec-swe-knowledge-014",
@@ -5141,10 +5141,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "b31db36ea7f96fba2e01b86f09cb3ea46654b57ae0f3ba14edcacbb3dcb2c8fc"
+      "content_hash": "e78f5f79d32e06cd983c2a0c5f8372c4b286d38575265c1ee134b9498871a0be"
     },
     {
       "question_id": "sec-swe-knowledge-015",
@@ -5169,10 +5169,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "a0b992b48d778d641413c78c21b163f07f9170ff606c69419ebab1e9f98862aa"
+      "content_hash": "dc05fb2f1ff6a8434ce95e643524fb8d9a56f0c843064a00f55e936e42aec97a"
     },
     {
       "question_id": "sec-swe-knowledge-016",
@@ -5197,10 +5197,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "eb37b3becd4ac353ca82688f3f9ebbe8d50f6bc0eb1ddd7be5f90c10cc04d555"
+      "content_hash": "17038dfde632167573a7fa7391a67be9089dfd851fcfe02f748e1e70d3aefd7e"
     },
     {
       "question_id": "sec-swe-knowledge-017",
@@ -5225,10 +5225,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "8b24998db2f0d04626b3862546aeb51b86678a01a147d8172d129b01733bd97b"
+      "content_hash": "7a0bbe0ba6c895b9d68ea04288175ab5845463ced54d2d0ac53ae2f063e94ceb"
     },
     {
       "question_id": "sec-swe-knowledge-018",
@@ -5253,10 +5253,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "36733046e3008ce300f5800db47578a2bd74274cd992056d6bbe6194d5c8784c"
+      "content_hash": "fc02270425714478e22b9b30354194bae2f0db288aaefd3059827b9b024decde"
     },
     {
       "question_id": "sec-swe-knowledge-019",
@@ -5281,10 +5281,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "5c215122ae94d4eeb163d4806c4a6cd226a27d40f4912bf498f4a0dab81bb55a"
+      "content_hash": "219622a3ec56a1f31becd63d9fa94f076538fa63c931285f41e316b619e99ebb"
     },
     {
       "question_id": "sec-swe-knowledge-020",
@@ -5309,10 +5309,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "8187cc864c9ba88401d3fa36f0ac6baee4a48a3c56c1f016c4f2673a5f9d4440"
+      "content_hash": "04636c753e9df3bcfda193dd4e8b2391d0d2587ec84101c73231f223ffe87946"
     },
     {
       "question_id": "sec-swe-resume-001",
@@ -5335,10 +5335,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "9d2d9924d8cc301c2a2170d353555bc86669ce788027ab8d4378fca8861322d2"
+      "content_hash": "1a0713b6cafceb11c51b69e4ba5bc1931a00021fdd94cc6e95a8171ace7be206"
     },
     {
       "question_id": "sec-swe-resume-002",
@@ -5361,10 +5361,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "7d9c8aeaf294621d52cf08416fa45376531c3be71d57dad949c37170ad24995b"
+      "content_hash": "a80c12019488193cb5d9d3552508caea21cfffb563abd08b43e4af4d669379b3"
     },
     {
       "question_id": "sec-swe-resume-003",
@@ -5387,10 +5387,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "f2a5b5a2906196033be0c013c479a591453b1154ea2f019eceb89ab539ba48ee"
+      "content_hash": "a52cb00ca087f1d4bc6cfb9a2b5724d78723daf2c50cd4ea12e63c4388af1e0b"
     },
     {
       "question_id": "sec-swe-resume-004",
@@ -5414,10 +5414,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "8f3b2e290cf8418a8df44e88674c5aa42a5cbe8d50521ed9265ec3c71dd97dfb"
+      "content_hash": "1aaab00783a6377b08d9751b7764ac55f7c060e47fcc31e3823b695a4b3cdefb"
     },
     {
       "question_id": "sec-swe-resume-005",
@@ -5440,10 +5440,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "1180574c19445295ad2052d45c767f31e37e85793ab6a574f1055db80d091057"
+      "content_hash": "a7ff14df653a34409f960c9288d587a88e152dc5ba615f37be0c00f26f18c22e"
     },
     {
       "question_id": "sec-swe-scenario-001",
@@ -5467,10 +5467,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 90,
       "freshness_label": "current",
-      "content_hash": "dcc5349cae10a8ed6f6dfef21989a9c8959d0b43216a1c6984a4e2bbd7e2c061"
+      "content_hash": "b94da849ba03b37c6c4e4f9ea9fcf075c2a538ae4e58669556d82f806ef298d3"
     },
     {
       "question_id": "sec-swe-scenario-002",
@@ -5494,10 +5494,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 90,
       "freshness_label": "current",
-      "content_hash": "e80bb627fba4a2d0766d9c2bb216fdaf6e8bccc6b43cc0dc310c251b1875d370"
+      "content_hash": "adf630ee0faa1ba640ce602e37cc55e7ece09035db54f28342fbbcee5e456ff3"
     },
     {
       "question_id": "sec-data-knowledge-001",
@@ -5520,10 +5520,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "accba8b0908204e1479c634e78766eeb8473b55e359e955383eba372c0a35fb3"
+      "content_hash": "1b6fc4d3d036fce824efdb5a70ef2e5350fdefa0ab7a07e4db06f41692997313"
     },
     {
       "question_id": "sec-data-knowledge-002",
@@ -5546,10 +5546,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "03c9e60cfc31b14447f8b5bbfe0980c78bd0f249198f03f37b9b743392cb6909"
+      "content_hash": "5e0718c7f7933ddfc4aa87cb133422c0d6816d740c029ebe90554cbf7a675661"
     },
     {
       "question_id": "sec-data-knowledge-003",
@@ -5572,10 +5572,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "d6c253a05015b35d9eefb68cd4ad8cbe8858133e31b955dcb0f2cb3a0f44e923"
+      "content_hash": "9a6375c70aa6f09515434775301d84dfcd807f355e8fa43733297e11f4ef6940"
     },
     {
       "question_id": "sec-data-knowledge-004",
@@ -5598,10 +5598,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "0061f9e33fc65ef92023ba5dd08e4a847f09f11c1b468edcae08db8594c8d073"
+      "content_hash": "b4aeb5d0b6fe6c1661a2eb774be74c9767c12dbcb914a529079dce496d84fb66"
     },
     {
       "question_id": "sec-data-knowledge-005",
@@ -5624,10 +5624,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "1a2e95626cf3fc878b51cafa722f013587ef992676b1c040fea1df545ff9acbf"
+      "content_hash": "08d38d76c3dcca96c254d9068355064b9fbb51af770591b25900ce67074a27b2"
     },
     {
       "question_id": "sec-data-knowledge-006",
@@ -5652,10 +5652,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "93c4778e1acbc8933eccec7eafa13e8aca912a0ee8a3a7a4495de0ee7490ab87"
+      "content_hash": "426ff17f2e6cfc18b06786c96ef5676e05bd320a2f32e328aa935d71d1557b91"
     },
     {
       "question_id": "sec-data-knowledge-007",
@@ -5680,10 +5680,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "4f302af8f59091fffd84013e46906c592111e1ebe7437a06a18a8a6b1ae4a958"
+      "content_hash": "e61083bab4f5e54d425aaa5175858d16d4fc3a089d02b3210127be1c6eb3d003"
     },
     {
       "question_id": "sec-data-knowledge-008",
@@ -5708,10 +5708,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "c813e0a889128339d1408fd234916a98a6b2e3d3631b7035d55494f37c0f0649"
+      "content_hash": "8041cc371a07bcad780216103162588fd78a6c8c0053f000646cad1088d71fdd"
     },
     {
       "question_id": "sec-data-knowledge-009",
@@ -5736,10 +5736,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "f3143c34453006e06efbc04546f3fd1504829c20f2c6a977ddb913243bb2bc66"
+      "content_hash": "bf8c54e0e5d0c73c55fdc43ed02ce64049e05aa6bef082eda983c6d56e8b445a"
     },
     {
       "question_id": "sec-data-knowledge-010",
@@ -5764,10 +5764,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "b82e912e61d2760d1691b427ac863849a91a7dc39a5eed05229b51ab6f2113d2"
+      "content_hash": "9eb4e930e58d4c8cc99450132d2028d3fb5cd594c8cdda86fc31a5ec2e4652c9"
     },
     {
       "question_id": "sec-data-knowledge-011",
@@ -5792,10 +5792,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "bf850599821383336e9ec1a11a430d614c7b3893a916b3e3175cf4385c1f303a"
+      "content_hash": "fe57b983f9bb11f3f8146f086932b56dbd5e9f6645ef6ee0b7fb91d6425a7edf"
     },
     {
       "question_id": "sec-data-knowledge-012",
@@ -5820,10 +5820,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "549cdd3ebb711adf1c72b311c294ae54384bcac64907a577b046d4bb51f5523c"
+      "content_hash": "ff504f8e7f0984a72a441b1979f4a7d7694ac055755f62d578110f8576f17c3c"
     },
     {
       "question_id": "sec-data-knowledge-013",
@@ -5848,10 +5848,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "af454836cc9bc19b7a758f78ed519f211ab7f48350b7063fc7f64217a113dcb7"
+      "content_hash": "9200c93b1c2c084baeee941ef988bead9f4edea5842ddb4eda6b55dbbe98647b"
     },
     {
       "question_id": "sec-data-knowledge-014",
@@ -5876,10 +5876,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "ea2fa4b3b558567690b357ceae783cda8a2b136231ed558351a9295bbf69e986"
+      "content_hash": "49f1896fa16a587533e528125486f398c9e4b2321db7d05a454259b7b43b025d"
     },
     {
       "question_id": "sec-data-knowledge-015",
@@ -5904,10 +5904,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "0f58945da8cc95ca265d11ca02a1a6e793e7c0db2127dab3ec1e201a8f1a703f"
+      "content_hash": "a767d106fec8c9cea771b9b9ef07bfaa3dac5f357485e122ac33a1c01b319ac0"
     },
     {
       "question_id": "sec-data-knowledge-016",
@@ -5932,10 +5932,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "b6c7b0bd18456c4a166792af489c8d4cffd9f534d7bc7a2137235f7f9c9ae4a4"
+      "content_hash": "96728c72ca216e171d8ff9f595e228058016cf07543f9e6709306ad2d13597c5"
     },
     {
       "question_id": "sec-data-knowledge-017",
@@ -5960,10 +5960,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "ebf7aaadc68a3519ab1b3b1bf61deb07fbea22d4bbff9a9a674e4a7643522342"
+      "content_hash": "01d444671c52206242f02d6a9abcb939768fd2f19d77d761d294868876bb674f"
     },
     {
       "question_id": "sec-data-knowledge-018",
@@ -5988,10 +5988,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "da7902c49ac84b3de336e0d3511c084b3b36fc1e5491c524256515f141f4051e"
+      "content_hash": "e72cc704065dc58965fa1c0134de07004551e51f46f59f053f5ebd89b00d70f1"
     },
     {
       "question_id": "sec-data-knowledge-019",
@@ -6016,10 +6016,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "283e996ca8509f6ba6344ae0eedaeb4bd2b057b1adc7e657187c55a3e6d3460c"
+      "content_hash": "b3aa6e4b53f0ff8960781edc488d1abdccf22f4738f696dd229dae6cd8ede6d0"
     },
     {
       "question_id": "sec-data-knowledge-020",
@@ -6044,10 +6044,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "4ba8ae34cf1a2285afbbc3b65aa700e852070b774bdd028e9ce85bbc51374845"
+      "content_hash": "35fc47eb33b063f0adf7f92a1b7c59fcc5098fed4e9a571f43e74aca8c390ca8"
     },
     {
       "question_id": "sec-data-resume-001",
@@ -6070,10 +6070,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "de4b5d468b6e6df83b9c63626c665007c2c2ecc0ecc0740dfc139acc516020fe"
+      "content_hash": "4670445b58c54e3ac0b8d3020f0e1985caea561cfad03f3dd772a2454ad14126"
     },
     {
       "question_id": "sec-data-resume-002",
@@ -6095,10 +6095,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "8636f2056878e1c6cb6a957e7660ae28956e418724ae20ae43762b67ed8f7149"
+      "content_hash": "0ebb8019cb3f9fbf269f8b343cfa8dd00d6f93fc836baab0d2ae3d96b8ab688c"
     },
     {
       "question_id": "sec-data-resume-003",
@@ -6122,10 +6122,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "d2eb093a38e499c70f7059762fd7bc6d6c6a5ec24045aabf9b9f75b3de1e62c6"
+      "content_hash": "e487b76c1bedddee1c109d5f0a1fea46df2909b8adf703ae8093aa0008185455"
     },
     {
       "question_id": "sec-data-resume-004",
@@ -6148,10 +6148,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "fbafa13a1f8a98494f53598fb95af582df1e2a9d25e762a65cc1a5561470e0d9"
+      "content_hash": "b756734a4a229e95630d9b4d28d97352d459f910611ea2d5d6ce71e38333a700"
     },
     {
       "question_id": "sec-data-resume-005",
@@ -6174,10 +6174,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "2ce1dc197a626f7f6fc2f63d32a4c12bb58c3c5aa145a432afe7e244a5138a8a"
+      "content_hash": "df2d197c1bd8ebfc0665e4c6f4b69178904af2cec2459cca7e7499d4f0933091"
     },
     {
       "question_id": "sec-data-scenario-001",
@@ -6201,10 +6201,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 90,
       "freshness_label": "current",
-      "content_hash": "85e83e13ce5476e229d68f212792b060a8af455d6e95d07a35d2f55979105503"
+      "content_hash": "f67822696d5a867663e87c8bc3527c671bb90f5b75830365cbef0055f2bd1533"
     },
     {
       "question_id": "sec-data-scenario-002",
@@ -6228,10 +6228,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 90,
       "freshness_label": "current",
-      "content_hash": "cfa421097f8a2c9fc5ae04ea4da9ee3913302acb611666a601615f83c76d7421"
+      "content_hash": "a64268ed27da59d4b642b4d27e71dd037e980fcccd975bca92d5ef4d12c749d8"
     },
     {
       "question_id": "sec-biz-knowledge-001",
@@ -6254,10 +6254,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "e35c44394b87ebd26dc960e32df3733e995993c419ecc092fb55cebeed2e3c47"
+      "content_hash": "98cf242554c9e67f387216603ae0a3d3e1a0ac4d2a12961c83f765e57b5dcd8b"
     },
     {
       "question_id": "sec-biz-knowledge-002",
@@ -6280,10 +6280,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "68fe08caee053373060ae2f516c2480a2913243a2c69b9899a78b0244ac5ef06"
+      "content_hash": "e3040ddf9322bbe1e8d9ac95d6bced5582b488e9095fb121dc16ccd3a83410bc"
     },
     {
       "question_id": "sec-biz-knowledge-003",
@@ -6306,10 +6306,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "03114fc4eada74b08f03614a231f69154cfb8bccf31e42cf0f8873efb9a81ce4"
+      "content_hash": "a6c5bf9bcabed73f021e5d58f6baff4abc866f079dcbbb1e1f71fd323e153369"
     },
     {
       "question_id": "sec-biz-knowledge-004",
@@ -6332,10 +6332,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "1a6dc9bff46679074a9ac4a30cd2488be6433e2c4e91cdeb35dccea0f10c49aa"
+      "content_hash": "b699abc6a2c88db3c7dcd2b3512d3fd556383db2a4177b8da469bdbc8bfa87d5"
     },
     {
       "question_id": "sec-biz-knowledge-005",
@@ -6358,10 +6358,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "6a05fb6c56994e97c7e597f49d54eab446afe5bf740855bbdcdc4f61b3afd9f9"
+      "content_hash": "b4443ed1900c3a6f69e8de3927ce7b26111c527e726e6b1fc8753112973ebcc4"
     },
     {
       "question_id": "sec-biz-knowledge-006",
@@ -6386,10 +6386,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "342914ac7337119dcc56188ef0379221a52cf4036268a9ea0fb3ccc3d51ac7d1"
+      "content_hash": "92eb7d9539ebd89afff6972c146e701e50ce36fc6fcf0710546f0bb45847aefc"
     },
     {
       "question_id": "sec-biz-knowledge-007",
@@ -6414,10 +6414,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "ce4bd4a42b8cb5b1cf2878baf9f2c72546c4b8f95c07fd5093cc6f77aa759992"
+      "content_hash": "23d5474dd845ff29b315c4b6d7bf0c2a4cb524cdbde2b3a6995af02e980f32b0"
     },
     {
       "question_id": "sec-biz-knowledge-008",
@@ -6442,10 +6442,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "52a90c909b5c386cb7edb3f5b1de8721f7e25bc84ba42d4f96199fd716c1360d"
+      "content_hash": "d4185b43bfe3c7418736f240ce1ce7dd64a9aa9a3614b0fe1b8744b7e8721e69"
     },
     {
       "question_id": "sec-biz-knowledge-009",
@@ -6470,10 +6470,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "eca783d308a1ddf08e397cad9fd32f5ca0491d1bae599cafd60e52028888a6bd"
+      "content_hash": "00b887a5e980406ed5ca2b9b609e0f427fb809e6395eff7fcad9c5e3f566673b"
     },
     {
       "question_id": "sec-biz-knowledge-010",
@@ -6498,10 +6498,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "efda3ad32d9203e295d1380b8d097457ce1aad6b007838b0df3a10314ca06547"
+      "content_hash": "58c5a4ef9c12a4443380eb8a7124a9a754bf16c47b8839c3653e18aae9b0e36b"
     },
     {
       "question_id": "sec-biz-knowledge-011",
@@ -6526,10 +6526,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "14a9366d6a1daf514d3c952fedff1c28bf1e91c2f97bc92ac0698fd59aea6430"
+      "content_hash": "2d6cf357c1fd84b69afe3027986f2d5d744797b2295b23dfe788b0784a10259e"
     },
     {
       "question_id": "sec-biz-knowledge-012",
@@ -6554,10 +6554,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "41889b9cbf4b6e6d74a27d8434c2618728aa1e73b5ace3f2a143c12a9919df9f"
+      "content_hash": "99538bb4defac5ab2a4b2d5d4ad1dca2c3803cae29738df9ef2ab0838d8d0065"
     },
     {
       "question_id": "sec-biz-knowledge-013",
@@ -6582,10 +6582,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "f8af55dfa8dd3dd2e60f39215972826f8848a6f0c41ac5f8821308a75d82c7a1"
+      "content_hash": "26eb3bf6da082de21cd82cc52835e91198c862ca6d1ca8bee2b8238bda5d8304"
     },
     {
       "question_id": "sec-biz-knowledge-014",
@@ -6610,10 +6610,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "afc4595ebc45a1c12f760668c47d8d83f30b96115c1bbf94a3217e123a791164"
+      "content_hash": "be25d285e71b0d0570bd9b232c1a1bb3b50eafd036c6be4c51e151ac3d13bc77"
     },
     {
       "question_id": "sec-biz-knowledge-015",
@@ -6638,10 +6638,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "1180e90e1b3642f7593f7eaf1e0463dce539cb7b56fa9994525872699f9656a1"
+      "content_hash": "cc526b479b6c4348c7fc5b9ba43c2b0213da0d2d384f2eca1090ec6a95c3d96f"
     },
     {
       "question_id": "sec-biz-knowledge-016",
@@ -6666,10 +6666,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "303eccf554f2b9bf17bf4f31930df3d69a712191e0741b28058ddc710fba8cc6"
+      "content_hash": "eb53e07bf3057e2e5947ab377860c08c5a5619f219045733a5352a51bf0c874c"
     },
     {
       "question_id": "sec-biz-knowledge-017",
@@ -6694,10 +6694,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "ef261afd4392a485e867007f793d9a7f8bb391ba9278f2ebfa42cef028c7d3c7"
+      "content_hash": "23383a6aff45c02df6d2a850e04b93ed28b79fb2b5de28beb95e09c40abe6f20"
     },
     {
       "question_id": "sec-biz-knowledge-018",
@@ -6722,10 +6722,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "ec0e41fd933a7523651cf57f17a3c26b1236e6a825557bc6ec576661ed03e3d6"
+      "content_hash": "28b09261710b6d583967b9d99ce9fb81372e93ef31f82cf0cbc55c01c6184ca4"
     },
     {
       "question_id": "sec-biz-knowledge-019",
@@ -6750,10 +6750,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "8bdb8d7d14f2f903bc1807afb75f9b036d1c0f3bb6b4024f2b332d70c377bfff"
+      "content_hash": "770a791c0f79d68da96f8add901f8af60d4bc2bc24fdf281b7869310b1b3eef1"
     },
     {
       "question_id": "sec-biz-knowledge-020",
@@ -6778,10 +6778,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "d9286eff9eb490fc0f8ba59fc8b8527c87ba6354e87ae8f4937e7d058dedf497"
+      "content_hash": "2bb63d5edfb36a100ef28c05ec88600e407220b2acd2c8d0679cca5d2a9e9706"
     },
     {
       "question_id": "sec-biz-resume-001",
@@ -6805,10 +6805,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "00385edc7fe7da897234a9deb08dbb7cd48e03a684df6453e9654a3fbaef82d5"
+      "content_hash": "c19b8edbf7fed603aa0cd582af0338ece5f5cdc90964745e7563063740874a1f"
     },
     {
       "question_id": "sec-biz-resume-002",
@@ -6831,10 +6831,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "5e4bd0603bc4258e4001cf5a8dc82be4080556144fa126984df91efa8b814179"
+      "content_hash": "8d206212c1332c9457c704358058d6427b831dadec1914a7b1de7b3e785d4dd2"
     },
     {
       "question_id": "sec-biz-resume-003",
@@ -6858,10 +6858,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "921a16d6a8fe061504d2ebc8da8b6b8d252b889575e371e5c779b51762322c75"
+      "content_hash": "f6d9744b261745737a578543b3e26b204a02a3fe6c8e9b94bbaecc915f289b73"
     },
     {
       "question_id": "sec-biz-resume-004",
@@ -6885,10 +6885,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "bada5554ee03a8b50074689fe53dcb7ee41e87d7203dbaba121b9a13b4f6b5aa"
+      "content_hash": "2fa55d848bb159d1526efcd97fba4916271c448ae245abd380e1bac8dd6f0718"
     },
     {
       "question_id": "sec-biz-resume-005",
@@ -6912,10 +6912,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "0359dc57f958e38f86662d2223735fa2d3b984a61febf8b750db1cd9ca1e455e"
+      "content_hash": "67437b391f9518e4ed74e2a75473fe76848119e93ac862e8d1343f8fc0f7d148"
     },
     {
       "question_id": "sec-biz-scenario-001",
@@ -6939,10 +6939,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 90,
       "freshness_label": "current",
-      "content_hash": "232b0608242250a560604ee43d827da3e54c2a5e190414ea24e66d4b71a45d71"
+      "content_hash": "1d7ead9042270164e18b5e7f2f0b13f1e01739f7692ae46a17d8ef47c112e7dc"
     },
     {
       "question_id": "sec-biz-scenario-002",
@@ -6966,10 +6966,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 90,
       "freshness_label": "current",
-      "content_hash": "7f313af419acaa592ebe830a8de7188194c1894256568cf01b2ad616b302a576"
+      "content_hash": "88d173c02ae9c0795129b4bfbd78ab452a10426c99f84108e0d904cb49c557ab"
     },
     {
       "question_id": "sec-generic-knowledge-001",
@@ -6992,10 +6992,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "5fcd2336d47e7b8561782fea99862d3924943c2d03e61ff967c3989debbf8394"
+      "content_hash": "816455ba3104516a82e4a48d83ca6c4415f643c10715a46a447d50c0c2f7064e"
     },
     {
       "question_id": "sec-generic-knowledge-002",
@@ -7018,10 +7018,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "60b1d1b41dbccbc38367486e288e71a06edfd6eec500038c6947dd4f6c50c75d"
+      "content_hash": "bb2b4c3318776325ae7aaa4f74b0bd2bce08351ab5b62edef5857864ad3f65e2"
     },
     {
       "question_id": "sec-generic-knowledge-003",
@@ -7044,10 +7044,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "681b8a984ab6e8c3def10785050b63e9ff07f7c8f2145deb0180b79dd9813897"
+      "content_hash": "48109ce2fed4932ceb426786e064fa2b37eb5c268e99139183670b6ad4cdbca0"
     },
     {
       "question_id": "sec-generic-knowledge-004",
@@ -7070,10 +7070,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "41b466a8f2e6f34fdff7fa39bdbe79e661a035e4233097cff099de372e234b95"
+      "content_hash": "74bc33b8ce6e404d6b7f32b4447520ebc8cab9fc2dac6159d0606b1f5c565e80"
     },
     {
       "question_id": "sec-generic-knowledge-005",
@@ -7096,10 +7096,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "faa600eae886a75db6b42eadbbf221326c21b4d0a543684568f1dfcbe14d030b"
+      "content_hash": "de35469658b8e8dd2c2d69e2bb93a6f40abe2c85b78f2d4e702e6bf4316b6f4c"
     },
     {
       "question_id": "sec-generic-knowledge-006",
@@ -7124,10 +7124,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "b40f72eb9d512ec721a84a13b33f75307548375c09582decf3dc84a27ae453c9"
+      "content_hash": "8cfdb65c29b2a8e7806d33d999715a46ee88ba6a523aa058462e00494a86c7e8"
     },
     {
       "question_id": "sec-generic-knowledge-007",
@@ -7152,10 +7152,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "7f3dfb18c7f29f5f6856f236217754de738a06fbb8a5ab859ef5062be3377836"
+      "content_hash": "212c801d522dca91d2ce2e718fe6eb3a1956e055e0e9e1d0bf14c83cddb522e3"
     },
     {
       "question_id": "sec-generic-knowledge-008",
@@ -7180,10 +7180,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "22337c8402ec1611b419e97bfc9f4c9f9bf599e0163e5f522651ac22ca550914"
+      "content_hash": "81701f6c53a619e6cadf66cde1079c63f42e0b1851281f588997b3651fd83b6b"
     },
     {
       "question_id": "sec-generic-knowledge-009",
@@ -7208,10 +7208,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "4b07f5d25775724c9e4459896da22f4bf886c1437d7639ffc45bd33aac09d7fa"
+      "content_hash": "a3f39ad72c5f0e64af6a4f57899f17eefd22da6ef2c667961d382c4acea7043d"
     },
     {
       "question_id": "sec-generic-knowledge-010",
@@ -7236,10 +7236,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "1d8393d6f8fcf92b604834d702b56a79533323f8c195e57e57c8856b338ca9a8"
+      "content_hash": "74a47441023643b572406a73693e7de03baa337ffb5e90471d6247689d1ebb89"
     },
     {
       "question_id": "sec-generic-knowledge-011",
@@ -7264,10 +7264,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "abc05944cfc1034a5514bf6f9547d8d8f199b85da22b5801e03e51d0395751fa"
+      "content_hash": "4aee26711958d67d0fcae5b0f9bae2b4cb1dc9e2a3fba0f00c03f2780a53de97"
     },
     {
       "question_id": "sec-generic-knowledge-012",
@@ -7292,10 +7292,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "0aa84c7fc9223fbc60040e214d3f2c4a29665405320402cca5ec60744b76f385"
+      "content_hash": "64a2e6ef1326d96dbb94739b7cfc28b8bfdc5ddf47c39bcbe566ca1bba2f6241"
     },
     {
       "question_id": "sec-generic-knowledge-013",
@@ -7320,10 +7320,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "01697d0d86e93bd93357d079f5ccef6721d7c5e0cd0d2bc6292773f535b2207e"
+      "content_hash": "8e1bbf060d4d46e9981bc687b511c2a936409eeb114505bccb45849f2ff85f23"
     },
     {
       "question_id": "sec-generic-knowledge-014",
@@ -7348,10 +7348,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "c2aba1324582e3da1e0a55b0c051e4f906142976b409158fab602c22b773a74b"
+      "content_hash": "972e801c479653f34089ac9afe4ca8c27052d7c67e6b63f2fa4df5ef5ce8f6d4"
     },
     {
       "question_id": "sec-generic-knowledge-015",
@@ -7376,10 +7376,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "7dfd983552c67df18612722a1b93fd67216ea739600b55fdaec0a3a44210f8c7"
+      "content_hash": "7aaea06271bbd9c56f26c81709427ee81aebe8a339bdc05d7e430fb709ce3ea0"
     },
     {
       "question_id": "sec-generic-knowledge-016",
@@ -7404,10 +7404,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "1c9aa22155eec2aaaebd8ee62c9b6689da13ff4103c3d9b1cea69c7dfb521eda"
+      "content_hash": "3df2b65a5fec22865a96d9be139d4417774c993e6fa06bbbeadeb7d11dd2a390"
     },
     {
       "question_id": "sec-generic-knowledge-017",
@@ -7432,10 +7432,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "892c1cc470af5a72774fb1f49236b811c8e5cf7217ca8d76eff1e0a7c401880f"
+      "content_hash": "77fd01e5d062d1028ad72e05f2f9c1c65bcbed819a7823c2ffbef7206c9bd7e6"
     },
     {
       "question_id": "sec-generic-knowledge-018",
@@ -7460,10 +7460,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "b41f0b68baedba52642b89293ce5aaabf9f966e87f1db7f2676780ccc9c5b6af"
+      "content_hash": "b3a004aa4020299cefb6efd0f89da82710ca6be545d1d492978343ebfa55fd30"
     },
     {
       "question_id": "sec-generic-knowledge-019",
@@ -7488,10 +7488,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "73f80f0fbfe94aa446a09d1eafc510f76664034df6b46775df8d3fdf21a1224f"
+      "content_hash": "1bb88d8511e58aea59bc41e1398b506e900c7cdd658f6b7cebeb0d6d39bc950a"
     },
     {
       "question_id": "sec-generic-knowledge-020",
@@ -7516,10 +7516,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "afb2036b57eac7fbee6c518a273108f21f85bcb04d15990e2f2f011ad8726517"
+      "content_hash": "f17d802958f9bf74dcea91cd790249ae63120f47ff6ef0f93852058191c60ca5"
     },
     {
       "question_id": "sec-generic-resume-001",
@@ -7543,10 +7543,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "200c2565d2fcccac564758630b2903f18eb804d687efd5566629bc09264e3fd7"
+      "content_hash": "55d83242931e3c2595d7d052ec9b2ec4fd73cfcd3c53f43e14535146838782b3"
     },
     {
       "question_id": "sec-generic-resume-002",
@@ -7570,10 +7570,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "f90d1d4d2afe5c2d6db866e6a58b39ba1b6d53c39d2f8b1aa7156056d2cba190"
+      "content_hash": "f47827156e27a5cba01284e6790622e02d3128717abd4f466d69cc9379be00a9"
     },
     {
       "question_id": "sec-generic-resume-003",
@@ -7597,10 +7597,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "d27ea8cd3e6d861eafe598afbbe2cc6b150001b3d65b1b72e2c309567cbc5125"
+      "content_hash": "6fad1b97ea3336d31baa94cff1d54fc83184080d308e15d3c868912f38d83ce5"
     },
     {
       "question_id": "sec-generic-resume-004",
@@ -7623,10 +7623,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "c4f17f302aa9d0fb6574b729faa74198b2d6a1f7d71dfcdc608982bd5bc21f3e"
+      "content_hash": "5b9868353aba2ea28f6fea3c4ea7287816de0a3f84d3096f7b7ff429fa6d26a5"
     },
     {
       "question_id": "sec-generic-resume-005",
@@ -7648,10 +7648,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 180,
       "freshness_label": "current",
-      "content_hash": "e8cb61a31fc63cd48070b142439b0d7c6349fbbe67a7e6c4e01b8fa1e31f7ef5"
+      "content_hash": "851ee425fefae2405e0ad82d7f1d6797918cf841b09cfe2ae1913fb2244621e7"
     },
     {
       "question_id": "sec-generic-scenario-001",
@@ -7674,10 +7674,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 90,
       "freshness_label": "current",
-      "content_hash": "7f626790acbc8b531698d7d498c7291fa9ac40ebaf093acb4717029a911441c8"
+      "content_hash": "47a283808a92f036715ec24ec0f8484fe517084e3a539734198e092c9c9db7f9"
     },
     {
       "question_id": "sec-generic-scenario-002",
@@ -7701,10 +7701,10 @@
         "yotta-evidence-interview-v1"
       ],
       "status": "active",
-      "last_verified_at": "2026-11-25",
+      "last_verified_at": "2026-11-29",
       "stale_after_days": 90,
       "freshness_label": "current",
-      "content_hash": "6e25ec621ab5952f1bb7cd793672834fc1496f28e89fb1905c6bae9822fd19db"
+      "content_hash": "6d95aaf0309f1a36e6d2b93e3472316c7f302ad92e4010b1cb84c9f881bd5bd2"
     }
   ]
 }

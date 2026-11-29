@@ -41,4 +41,5 @@ jobs:
           console.log('release surface OK');
           NODE
       - run: npm test
+      - run: npm run test:maintenance
       - run: npm publish --access public

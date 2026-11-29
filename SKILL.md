@@ -1,7 +1,7 @@
 ---
 name: yotta-resume
 description: "元简 — 本地求职者简历诊断、单轮模拟面试与成品导出技能：分析简历结构、经历证据、量化指标、岗位匹配和风险，向用户追问缺失事实，给出逐条合理化修改建议，并运行由简历证据、JD 缺口和来源题库共同驱动的模拟面试与复盘，把确认后的内容导出为 DOCX/PDF。随包安装器在用户显式执行时会把技能文件复制到用户指定的智能体技能目录，并只在目标内清理旧开发残留。触发：简历诊断、改简历、简历追问、JD匹配、模拟面试、面试复盘、导出Word/PDF。边界：不编造经历，不承诺ATS、面试或Offer结果；不自动投递；不自动安装；不处理复杂设计作品集排版；核心简历处理默认在本地完成。"
-version: 0.2.6
+version: 0.2.7
 license: MIT
 allowed-tools: Read, Write, Bash
 metadata:
@@ -150,6 +150,8 @@ python scripts/yotta_resume.py contracts --format json
 - 当前可区分网络安全、软件研发、数据与人工智能、业务运营和通用兜底。
 - 题库共 270 项：6 个安全岗位族、软件研发、数据与 AI、业务运营和 `generic`
   各 27 项。行业信号明确时使用对应行业岗位族；冲突时 fail-closed。
+- 渠道副本按 10 个岗位族分片存放（`data/question-bank.d/`），运行时合并后
+  仍是同一份 270 项题库；单体文件只保留可校验索引，避免平台截断。
 - 新增行业时扩展 `data/industry-registry.json` 及 Schema，不需要修改主分析流程。
 - 多个行业信号接近时 `status=ambiguous`，不得自行猜测行业。
 
