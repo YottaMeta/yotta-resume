@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline contract tests for yotta-resume 0.2.7."""
+"""Offline contract tests for yotta-resume 0.2.8."""
 
 import hashlib
 import json

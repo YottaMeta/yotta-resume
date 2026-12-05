@@ -419,8 +419,8 @@ class CliTest(unittest.TestCase):
     def test_version(self):
         code, out, _ = self.run_cli(["--version"])
         self.assertEqual(code, 0)
-        self.assertEqual(yr.VERSION, "0.2.7")
-        self.assertIn("0.2.7", out)
+        self.assertEqual(yr.VERSION, "0.2.8")
+        self.assertIn("0.2.8", out)
 
     def test_audit_json(self):
         with tempfile.TemporaryDirectory() as tmp:
