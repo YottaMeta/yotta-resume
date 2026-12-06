@@ -368,7 +368,7 @@ class InterviewCliTest(unittest.TestCase):
     def test_version_is_current_release(self):
         completed = self.run_cli(["--version"])
         self.assertEqual(completed.returncode, 0)
-        self.assertIn("0.2.8", completed.stdout)
+        self.assertIn("0.2.9", completed.stdout)
 
     def test_start_answer_review_cli_flow(self):
         with tempfile.TemporaryDirectory() as tmp:
